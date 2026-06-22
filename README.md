@@ -1,75 +1,86 @@
 # 👋 Olá, eu sou o Thiago Marques
 
-<div align="center">
-  <img src="https://ghrs.vercel.app/api?username=ThiagoMarques16&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180">
-  <img src="https://ghrs.vercel.app/api/top-langs/?username=ThiagoMarques16&layout=compact&theme=tokyonight" alt="Top Langs" height="180">
-</div>
+## 🚀 Desenvolvedor Back-end Python
+
+Sou estudante de **Engenharia de Software** e desenvolvedor focado na criação de aplicações web utilizando **Python, Django, Flask, PostgreSQL e Tailwind CSS**.
+
+Tenho experiência prática no desenvolvimento de sistemas de gestão, autenticação de usuários, integração com bancos de dados relacionais, automação de processos e construção de interfaces modernas para aplicações web.
+
+Atualmente concentro meus estudos e projetos em arquitetura de aplicações, modelagem de dados, desenvolvimento back-end e boas práticas de programação.
+
+* 📍 Distrito Federal - DF
+* 🎓 Engenharia de Software
+* 💻 Foco em Desenvolvimento Web com Python
+* 🚀 Objetivo: Desenvolvedor Back-end Python Jr. / Django Jr.
+* 📚 Estudando continuamente Django, PostgreSQL, APIs REST e Arquitetura de Software
 
 ---
 
-### 🎯 Sobre Mim
-Sou apaixonado por transformar dados brutos em decisões estratégicas. Atualmente cursando **Engenharia de Software**, foco meus estudos na construção de pipelines de dados eficientes, automação de processos e visualização de impacto.
+## 🛠️ Tecnologias e Ferramentas
 
-- 📍 Distrito Federal - DF
-- 🚀 Objetivo: Analista de Dados / Engenheiro de Dados Junior
-- 🧠 Especialidades: **Python, SQL, Power BI e Automação ETL.**
+### Back-end
 
----
+`Python` • `Django` • `Flask`
 
-### 🧠 Tecnologias e Ferramentas
+### Banco de Dados
 
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Linguagens** | `Python`, `SQL`, `JavaScript`, `HTML/CSS` |
-| **Data Stack** | `Pandas`, `NumPy`, `SQLAlchemy`, `Requests (APIs)` |
-| **Bancos de Dados** | `MySQL`, `PostgreSQL`, `SQLite` |
-| **BI & Analytics** | `Power BI`, `Excel (Avançado)`, `DAX` |
-| **Ferramentas** | `Git/GitHub`, `Docker (Iniciante)`, `VS Code`|
+`PostgreSQL` • `MySQL` • `SQLite`
 
-<br />
+### Front-end
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/><br>Python
-      </td>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40"/><br>Pandas
-      </td>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="40"/><br>MySQL
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/color/48/power-bi.png" width="40"/><br>Power BI
-      </td>
-    </tr>
-  </table>
-</div>
+`HTML5` • `CSS3` • `JavaScript` • `Tailwind CSS`
+
+### Bibliotecas e Ferramentas
+
+`Pandas` • `SQLAlchemy` • `Requests` • `Git` • `GitHub`
+
+### Ambiente de Desenvolvimento
+
+`VS Code` • `Linux` • `Docker (Básico)`
 
 ---
 
-### 🛠️ O que eu desenvolvo
-- **ETL Automatizado:** Pipelines que extraem dados de APIs financeiras e carregam em bancos SQL.
-- **Dashboards Estratégicos:** Visualizações no Power BI com foco em métricas de negócio e performance.
-- **Automação:** Scripts em Python para limpeza de dados e otimização de tarefas repetitivas.
-- **Análise Exploratória (EDA):** Identificação de padrões e tendências em grandes volumes de dados.
----
+## 📌 Principais Competências
 
-### 📫 Vamos nos conectar?
-
-<div align="center">
-  <a href="https://thiagomarques.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfólio">
-  </a>
-  <a href="https://www.linkedin.com/in/thiago-marques016/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</div>
+* Desenvolvimento de aplicações web com Django e Flask
+* Criação de CRUDs completos
+* Modelagem e manipulação de bancos de dados relacionais
+* Integração com PostgreSQL
+* Sistemas de autenticação e autorização
+* Consumo e integração de APIs
+* Automação de processos utilizando Python
+* Desenvolvimento de interfaces responsivas com Tailwind CSS
+* Versionamento de código com Git e GitHub
 
 ---
 
-<p align="center">
-  <i>“Sem dados você é apenas mais uma pessoa com opinião.”</i> <br>
-  — <b>W. Edwards Deming</b>
-</p>
+## 💼 Projetos Desenvolvidos
+
+### Sistema de Ordem de Serviço
+
+Aplicação desenvolvida em Django para gerenciamento de chamados técnicos, cadastro de usuários, permissões, patrimônios e controle de atendimentos.
+
+### Neide Perfumes
+
+Sistema web para gerenciamento de produtos, clientes, vendas e controle financeiro utilizando Flask, PostgreSQL e Tailwind CSS.
+
+### Sistema de Estoque
+
+Aplicação para controle de produtos, autenticação de usuários e gerenciamento de estoque utilizando Python, Flask e banco de dados relacional.
+
+### Projetos de Automação
+
+Scripts em Python para integração de dados, manipulação de planilhas, geração de relatórios e automação de tarefas administrativas.
+
+---
+
+## 📫 Contato
+
+* 🌐 Portfólio: https://thiagomarques.netlify.app
+* 💼 LinkedIn: https://linkedin.com/in/thiago-marques016
+
+---
+
+> "Primeiro resolva o problema. Depois escreva o código."
+>
+> — John Johnson
