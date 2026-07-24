@@ -2,11 +2,6 @@
 
 ### 🚀 Desenvolvedor Back-end Python | Estagiário na Câmara dos Deputados
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ThiagoMarques16&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Thiago GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThiagoMarques16&layout=compact&langs_count=8&theme=tokyonight" alt="Top Langs"/>
-</div>
-
 <div align="center" style="display: flex; justify-content: center; align-items: center; gap: 10px;">
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=ThiagoMarques16&theme=tokyonight" alt="GitHub Streak" height="180em" />
@@ -46,11 +41,11 @@ Acredito fortemente que a melhor forma de aprender é construindo soluções rea
 
 ### 🔧 [Sistema de Ordem de Serviço](https://github.com/ThiagoMarques16) 
 Sistema completo para gerenciamento de chamados técnicos, controle de patrimônios e níveis de permissão de usuários.
-* **Tech Stack:** Python, Django, SQLite, Bootstrap.
+* **Tech Stack:** Python, Django, PostgreSQL, Tailwind.
 
 ### 🌐 [Neide Perfumes - E-commerce & ERP](https://github.com/ThiagoMarques16) 
 Aplicação web voltada para a gestão de vendas, controle financeiro e cadastro de clientes para o segmento de cosméticos.
-* **Tech Stack:** Python, Flask, PostgreSQL, Tailwind CSS.
+* **Tech Stack:** Python, Django, PostgreSQL, Tailwind CSS.
 
 ### 📦 [Sistema de Estoque](https://github.com/ThiagoMarques16)
 Controle inteligente de estoque com autenticação de múltiplos usuários, cadastro de produtos e rastreamento de movimentações.
