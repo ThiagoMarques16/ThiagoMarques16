@@ -2,9 +2,9 @@
 
 ### 🚀 Desenvolvedor Back-end Python | Estagiário na Câmara dos Deputados
 
-<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 10px;">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=ThiagoMarques16&theme=tokyonight" alt="GitHub Streak" height="180em" />
+<div align="center">
+  <a href="https://github.com/ThiagoMarques16">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThiagoMarques16&theme=tokyo-night&hide_border=true&bg_color=0f0f14" alt="Gráfico de Atividades do GitHub" width="100%" />
   </a>
 </div>
 
@@ -19,7 +19,7 @@ Atualmente atuo como **Estagiário na Câmara dos Deputados**, onde participo at
 Acredito fortemente que a melhor forma de aprender é construindo soluções reais. Por isso, dedico meu tempo livre criando sistemas de gestão, controle de estoque, ferramentas de vendas e automações inteligentes voltadas para produtividade.
 
 * 📍 **Localização:** Distrito Federal
-* 🎓 **Formação:**  Bacharelado em Engenharia de Software (Cursando) 
+* 🎓 **Formação:** Bacharelado em Engenharia de Software (Cursando)
 * 💼 **Atuação:** Estagiário de Desenvolvimento de Software na Câmara dos Deputados
 * 🚀 **Foco Atual:** Desenvolvimento Back-end
 
@@ -34,26 +34,6 @@ Acredito fortemente que a melhor forma de aprender é construindo soluções rea
 | **Banco de Dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
 | **Front-end** | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white) |
 | **DevOps & Ferramentas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-
----
-
-## 📌 Projetos em Destaque
-
-### 🔧 [Sistema de Ordem de Serviço](https://github.com/ThiagoMarques16) 
-Sistema completo para gerenciamento de chamados técnicos, controle de patrimônios e níveis de permissão de usuários.
-* **Tech Stack:** Python, Django, PostgreSQL, Tailwind.
-
-### 🌐 [Neide Perfumes - E-commerce & ERP](https://github.com/ThiagoMarques16) 
-Aplicação web voltada para a gestão de vendas, controle financeiro e cadastro de clientes para o segmento de cosméticos.
-* **Tech Stack:** Python, Django, PostgreSQL, Tailwind CSS.
-
-### 📦 [Sistema de Estoque](https://github.com/ThiagoMarques16)
-Controle inteligente de estoque com autenticação de múltiplos usuários, cadastro de produtos e rastreamento de movimentações.
-* **Tech Stack:** Python, Django, MySQL, Tailwind CSS.
-
-### 🤖 [Projetos de Automação & ETL](https://github.com/ThiagoMarques16) 
-Scripts inteligentes criados para extração, tratamento de dados (ETL) e geração de relatórios automatizados, além de integração com bots (Telegram/n8n).
-* **Tech Stack:** Python, Pandas, Selenium, PyAutoGUI, MySQL.
 
 ---
 
