@@ -2,12 +2,6 @@
 
 ### 🚀 Desenvolvedor Back-end Python | Estagiário na Câmara dos Deputados
 
-<div align="center">
-  <a href="https://github.com/ThiagoMarques16">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThiagoMarques16&theme=tokyo-night&hide_border=true&bg_color=0f0f14" alt="Gráfico de Atividades do GitHub" width="100%" />
-  </a>
-</div>
-
 ---
 
 ## 💻 Sobre Mim
